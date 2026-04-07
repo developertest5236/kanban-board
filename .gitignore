@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# env / secrets
+.env
+.env.*
+.envrc
+
+# node
+node_modules/
+npm-debug.log*
+
+# logs
+logs/
+*.log
+
+# build output
+dist/
+build/
+
+# misc
+coverage/
